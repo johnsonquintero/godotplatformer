@@ -1,0 +1,117 @@
+[gd_scene format=3 uid="uid://bomp574acl0nf"]
+
+[ext_resource type="PackedScene" uid="uid://dhpwun3vdcqap" path="res://player.tscn" id="1_3hls8"]
+[ext_resource type="Texture2D" uid="uid://c4asjuhumtx32" path="res://download.png" id="1_hn12h"]
+[ext_resource type="PackedScene" uid="uid://u0u13yekc5jj" path="res://platform.tscn" id="2_hbghi"]
+[ext_resource type="PackedScene" uid="uid://bxrhy023m511i" path="res://goal.tscn" id="4_ihfcg"]
+[ext_resource type="PackedScene" uid="uid://wg4j7dwx2sm" path="res://enemy.tscn" id="5_rka8t"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_3hls8"]
+
+[node name="Main" type="Node2D" unique_id=457608710]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=923676470]
+position = Vector2(200.00003, 252)
+scale = Vector2(4.5440006, 5.712)
+texture = ExtResource("1_hn12h")
+
+[node name="Ground" type="StaticBody2D" parent="." unique_id=1030380898]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground" unique_id=1337896483]
+position = Vector2(536, 646)
+shape = SubResource("WorldBoundaryShape2D_3hls8")
+
+[node name="Player" parent="." unique_id=282124808 instance=ExtResource("1_3hls8")]
+position = Vector2(-1848, 208)
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=113588450]
+position = Vector2(232, -16)
+zoom = Vector2(1.2, 1.2)
+drag_horizontal_offset = 1.0
+drag_vertical_offset = 1.0
+drag_left_margin = 1.0
+drag_top_margin = 1.0
+drag_right_margin = 1.0
+drag_bottom_margin = 1.0
+
+[node name="Platform" parent="." unique_id=1662966285 instance=ExtResource("2_hbghi")]
+position = Vector2(-1368, 248)
+
+[node name="Platform2" parent="." unique_id=1134862534 instance=ExtResource("2_hbghi")]
+position = Vector2(-1752, 32)
+
+[node name="Platform3" parent="." unique_id=1425948588 instance=ExtResource("2_hbghi")]
+position = Vector2(-1432, 88)
+
+[node name="Platform4" parent="." unique_id=2020018561 instance=ExtResource("2_hbghi")]
+position = Vector2(-1048, 160)
+
+[node name="Platform5" parent="." unique_id=1768404457 instance=ExtResource("2_hbghi")]
+position = Vector2(-1760, -52)
+
+[node name="Platform6" parent="." unique_id=1958868116 instance=ExtResource("2_hbghi")]
+position = Vector2(-1448, -120)
+
+[node name="Platform7" parent="." unique_id=2026684714 instance=ExtResource("2_hbghi")]
+position = Vector2(-1136, -184)
+
+[node name="Platform8" parent="." unique_id=1064215238 instance=ExtResource("2_hbghi")]
+position = Vector2(-816, -256)
+
+[node name="Platform9" parent="." unique_id=208353104 instance=ExtResource("2_hbghi")]
+position = Vector2(-520, -320)
+
+[node name="Platform11" parent="." unique_id=1310834065 instance=ExtResource("2_hbghi")]
+position = Vector2(-88, -24)
+
+[node name="Platform12" parent="." unique_id=571721473 instance=ExtResource("2_hbghi")]
+position = Vector2(288, -112)
+
+[node name="Goal" parent="." unique_id=559864778 instance=ExtResource("4_ihfcg")]
+position = Vector2(1440, -116)
+
+[node name="Platform10" parent="." unique_id=1327445721 instance=ExtResource("2_hbghi")]
+position = Vector2(592, -192)
+
+[node name="Platform13" parent="." unique_id=413688482 instance=ExtResource("2_hbghi")]
+position = Vector2(1392, 8)
+
+[node name="Platform14" parent="." unique_id=672071465 instance=ExtResource("2_hbghi")]
+position = Vector2(912, -280)
+
+[node name="Enemy" parent="." unique_id=1976637392 instance=ExtResource("5_rka8t")]
+position = Vector2(-792, 296)
+
+[node name="Enemy2" parent="." unique_id=286289671 instance=ExtResource("5_rka8t")]
+position = Vector2(-1640, 72)
+
+[node name="Enemy3" parent="." unique_id=1472505467 instance=ExtResource("5_rka8t")]
+position = Vector2(160, -160)
+
+[node name="Enemy4" parent="." unique_id=823081256 instance=ExtResource("5_rka8t")]
+position = Vector2(-1112, -80)
+
+[node name="Enemy5" parent="." unique_id=752895118 instance=ExtResource("5_rka8t")]
+position = Vector2(-624, -200)
+
+[node name="Enemy6" parent="." unique_id=240028767 instance=ExtResource("5_rka8t")]
+position = Vector2(-160, 104)
+
+[node name="Enemy7" parent="." unique_id=1854334920 instance=ExtResource("5_rka8t")]
+position = Vector2(584, -64)
+
+[node name="Enemy8" parent="." unique_id=107459163 instance=ExtResource("5_rka8t")]
+position = Vector2(1544, 144)
+
+[node name="Enemy9" parent="." unique_id=70150636 instance=ExtResource("5_rka8t")]
+position = Vector2(2192, 520)
+
+[node name="Enemy10" parent="." unique_id=1658843755 instance=ExtResource("5_rka8t")]
+position = Vector2(1584, 520)
+
+[node name="Label" type="Label" parent="." unique_id=803008800]
+offset_left = -24.0
+offset_top = -88.0
+offset_right = 33.0
+offset_bottom = -65.0
+text = "DOWN!"

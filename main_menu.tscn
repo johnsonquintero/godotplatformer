@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://cvj1cix7ud4mx"]
+
+[ext_resource type="Script" uid="uid://bxtxhqkvwv2sj" path="res://main_menu.gd" id="1_06t4h"]
+
+[node name="MainMenu" type="Control" unique_id=1308236117]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1160.0
+offset_bottom = 652.0
+script = ExtResource("1_06t4h")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1103304168]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="TitleLabel" type="Label" parent="." unique_id=21582291]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -548.0
+offset_top = -142.0
+offset_right = 546.0
+offset_bottom = -66.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.62, 0.31, 0, 1)
+theme_override_font_sizes/font_size = 55
+text = "The Adventures of Tung Tung Tung Sahur"
+
+[node name="WelcomeLabel" type="Label" parent="." unique_id=702892213]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -164.0
+offset_top = -62.0
+offset_right = 183.0
+offset_bottom = -13.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.7176471, 0.49411765, 0.26666668, 1)
+theme_override_font_sizes/font_size = 35
+text = "Click Start to Begin..."
+
+[node name="StartButton" type="Button" parent="." unique_id=911058584]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -124.5
+offset_top = 9.0
+offset_right = 124.5
+offset_bottom = 87.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Start Game"
+
+[node name="OptionsButton" type="Button" parent="." unique_id=1014158513]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -76.0
+offset_top = 114.0
+offset_right = 75.0
+offset_bottom = 175.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Options"
+
+[connection signal="pressed" from="StartButton" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="OptionsButton" to="." method="_on_options_button_pressed"]

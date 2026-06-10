@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://dfr5bcdmpfqop"]
+
+[ext_resource type="Script" uid="uid://bbgxgsxx1ky0i" path="res://lose_menu.gd" id="1_mykn2"]
+[ext_resource type="Texture2D" uid="uid://dja020ygy5c5f" path="res://cfr2e513ce9e2caws3.webp" id="2_wu46t"]
+
+[node name="LoseMenu" type="Control" unique_id=1780149829]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_mykn2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=768909587]
+position = Vector2(460, 0)
+scale = Vector2(1.7986112, 1)
+texture = ExtResource("2_wu46t")
+
+[node name="Button" type="Button" parent="." unique_id=2110825443]
+layout_mode = 0
+offset_left = 304.0
+offset_top = 248.0
+offset_right = 797.0
+offset_bottom = 664.0
+theme_override_font_sizes/font_size = 100
+text = "try again"
+
+[node name="Label" type="Label" parent="." unique_id=926121568]
+layout_mode = 0
+offset_left = 360.0
+offset_top = 112.0
+offset_right = 759.0
+offset_bottom = 280.0
+theme_override_font_sizes/font_size = 100
+text = "you lose"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

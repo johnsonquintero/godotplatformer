@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://dio8lmogt7ixs"]
+
+[ext_resource type="Script" uid="uid://boos1g1igk6o8" path="res://win_screen.gd" id="1_l2arl"]
+
+[node name="WinScreen" type="Control" unique_id=1308236117]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1160.0
+offset_bottom = 652.0
+script = ExtResource("1_l2arl")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1103304168]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(1, 0, 0, 1)
+
+[node name="TitleLabel" type="Label" parent="." unique_id=21582291]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -148.0
+offset_top = -86.0
+offset_right = 946.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.61960787, 1, 0, 1)
+theme_override_font_sizes/font_size = 55
+text = "YOU WIN!!"
+
+[node name="PlayAgain" type="Button" parent="." unique_id=911058584]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -124.5
+offset_top = 9.0
+offset_right = 124.5
+offset_bottom = 87.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 33
+text = "Play Again"
+
+[connection signal="pressed" from="PlayAgain" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="PlayAgain" to="." method="_on_play_again_pressed"]
